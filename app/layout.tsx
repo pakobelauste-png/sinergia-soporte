@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  manifest: "/manifest.json",
   title: "Sinergia Digital | Centro de Operaciones, Soporte On-Demand & Mesa de Ayuda",
   description:
     "Plataforma corporativa de asistencia técnica inmediata, pólizas empresariales, diagnóstico asistido por SinergIA y soporte remoto encriptado de Sinergia Digital.",
