@@ -5,7 +5,7 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "tech.sinergiadigital.asistencia",
+      "package_name": "aistencia.sinergia",
       "sha256_cert_fingerprints": [
         "60:8B:AA:02:D3:63:72:BB:49:35:C2:E0:EB:86:A3:BF:BF:07:43:FC:46:74:41:3A:11:01:EA:55:73:51:7C:B7"
       ]
