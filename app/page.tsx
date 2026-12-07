@@ -1,4 +1,3 @@
-cat << 'EOF' > /home/ubuntu/sinergia-soporte/app/page.tsx
 'use client';
 
 import React, { useState, useRef, useEffect } from 'react';
@@ -865,4 +864,3 @@ export default function SinergiaSoporteHome() {
     </div>
   );
 }
-EOF
