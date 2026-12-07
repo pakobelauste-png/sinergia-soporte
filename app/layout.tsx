@@ -315,7 +315,7 @@ export default function RootLayout({
 
             <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
               <p>
-                © {new Date().getFullYear()} Sinergia Digital. Todos los
+                © 2026 Sinergia Digital. Todos los
                 derechos reservados.
               </p>
               <p className="font-mono text-slate-400">
